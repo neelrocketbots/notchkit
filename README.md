@@ -1,7 +1,6 @@
 # NotchKit
 
 [![CI](https://github.com/neelrocketbots/notchkit/actions/workflows/ci.yml/badge.svg)](https://github.com/neelrocketbots/notchkit/actions/workflows/ci.yml)
-[![Buy Me a Coffee](https://img.shields.io/badge/Buy_Me_a_Coffee-support-FFDD00?logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/neel.actual)
 
 A chrome kit for a notch "island" on macOS: the black shape that grows out of a MacBook's notch, folds back into it, and can be pulled out as a floating card.
 
