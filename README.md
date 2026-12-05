@@ -142,10 +142,6 @@ Coming next, in this order:
 
 Until those land, a client owns its panel and its state, as `Examples/NotchKitDemo` shows.
 
-## Support
-
-NotchKit is free and MIT licensed. If it saves you time, you can [buy me a coffee](https://buymeacoffee.com/neel.actual).
-
 ## License
 
 MIT. See [LICENSE](LICENSE).
